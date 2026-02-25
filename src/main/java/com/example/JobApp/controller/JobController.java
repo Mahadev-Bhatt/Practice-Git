@@ -33,6 +33,7 @@ public class JobController {
     @GetMapping("/job/{id}")
     public Jobsss getJobId(@PathVariable int id){
         System.out.println("Hello world ");
+        System.out.println("Hello world  2");
 
       return   userservice.getJobById(id);
 
