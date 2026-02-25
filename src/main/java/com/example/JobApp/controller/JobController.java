@@ -19,10 +19,10 @@ public class JobController {
 
         userservice.addJob(jobsss);
     }
-    @GetMapping("/get")
-    public List<Jobsss> getAllJobs(){
-        return userservice.getAlljobs();
-    }
+//    @GetMapping("/get")
+//    public List<Jobsss> getAllJobs(){
+//        return userservice.getAlljobs();
+//    }
 
     @PostMapping("/add")
     public ResponseEntity<?>addJobs(@RequestBody Jobsss j)
@@ -32,9 +32,11 @@ public class JobController {
 
     @GetMapping("/job/{id}")
     public Jobsss getJobId(@PathVariable int id){
-
+        System.out.println("Hello world ");
 
       return   userservice.getJobById(id);
+
+
     }
 
 
