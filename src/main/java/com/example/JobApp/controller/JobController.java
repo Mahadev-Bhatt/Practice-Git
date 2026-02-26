@@ -17,7 +17,7 @@ public class JobController {
     public void  hii(@RequestBody Jobsss jobsss)
     {
 
-        userservice.addJobss(jobsss);
+        userservice.addJobssM(jobsss);
     }
 //    @GetMapping("/get")
 //    public List<Jobsss> getAllJobs(){
